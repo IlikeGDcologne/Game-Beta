@@ -1,0 +1,122 @@
+<html>
+  <head>
+    <title>Multiplayer Demo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" type="text/css" />
+  </head>
+  <body>
+    <div class="game-container"></div>
+    <div class="player-info">
+      <div>
+        <label for="player-name">Your Name</label>
+        <input id="player-name" maxlength="10" type="text" />
+      </div>
+      <div>
+        <button id="player-color">Change Color</button>
+      </div>
+    </div>
+    <button id="settingsButton" class="settings-button">⚙</button>
+
+    <div id="emotePicker" class="emote-picker">
+      <button class="emote">😀</button>
+      <button class="emote">😂</button>
+      <button class="emote">😍</button>
+      <button class="emote">😎</button>
+      <button class="emote">😡</button>
+      <button class="emote">😭</button>
+
+      <button class="emote">👍</button>
+      <button class="emote">👎</button>
+      <button class="emote">❤️</button>
+      <button class="emote">🔥</button>
+      <button class="emote">💀</button>
+      <button class="emote">🎉</button>
+
+      <button class="emote">✨</button>
+      <button class="emote">🤔</button>
+      <button class="emote">😴</button>
+      <button class="emote">😱</button>
+      <button class="emote">😈</button>
+      <button class="emote">👋</button>
+    </div>
+
+    <button id="emoteButton" class="emote-button">😀</button>
+
+    <div class="chat-container">
+      <div class="chat-header">
+        <span>💬 Chat</span>
+        <button id="clear-chat">Clear</button>
+      </div>
+
+      <div id="chat-messages" class="chat-messages"></div>
+
+      <input
+        id="chat-input"
+        type="text"
+        maxlength="100"
+        placeholder="Press Enter to chat..."
+      />
+    </div>
+
+    <div class="player-list">
+      <div class="player-list-title">
+        👥 Online (<span id="online-count">0</span>)
+      </div>
+
+      <div id="player-list"></div>
+    </div>
+
+    <div id="settingsModal" class="settings-modal hidden">
+      <div class="settings-window">
+        <h2>⚙ Settings</h2>
+
+        <div class="setting">
+          <label>🎵 Background Music</label>
+
+          <input type="checkbox" id="musicToggle" checked />
+        </div>
+
+        <div class="setting">
+          <label>🔊 SFX Volume</label>
+
+          <input
+            type="range"
+            id="sfxVolume"
+            min="0"
+            max="1"
+            step="0.05"
+            value="0.5"
+          />
+        </div>
+
+        <button id="closeSettings">Close</button>
+      </div>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-database.js"></script>
+    <script>
+      const firebaseConfig = {
+        apiKey: "AIzaSyCB7Uz4VwviCGN2qGSdGR_-cEtJmChOoAc",
+        authDomain: "game-5cc7a.firebaseapp.com",
+        databaseURL: "https://game-5cc7a-default-rtdb.firebaseio.com",
+        projectId: "game-5cc7a",
+        storageBucket: "game-5cc7a.firebasestorage.app",
+        messagingSenderId: "828949227394",
+        appId: "1:828949227394:web:0aaef90dfbca13f6ef119b",
+        measurementId: "G-PMNRERHHVT",
+      };
+
+      firebase.initializeApp(firebaseConfig);
+    </script>
+
+    <script src="KeyPressListener.js"></script>
+    <script src="game.js"></script>
+  </body>
+</html>
