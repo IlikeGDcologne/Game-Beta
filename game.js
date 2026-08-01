@@ -156,10 +156,10 @@ function stopMovementSound() {
   const clearChatButton = document.querySelector("#clear-chat");
   const playerList = document.querySelector("#player-list");
   const onlineCount = document.querySelector("#online-count");
-  const walkSound = new Audio("sounds/walk.mp3");
-  const sprintSound = new Audio("sounds/sprint.mp3");
-  const coinSound = new Audio("sounds/coin.mp3");
-  const bgMusic = new Audio("sounds/forest.mp3");
+  const walkSound = new Audio("walk.mp3");
+  const sprintSound = new Audio("sprint.mp3");
+  const coinSound = new Audio("coin.mp3");
+  const bgMusic = new Audio("forest.mp3");
   const settingsButton = document.querySelector("#settingsButton");
   const settingsModal = document.querySelector("#settingsModal");
   const closeSettings = document.querySelector("#closeSettings");
